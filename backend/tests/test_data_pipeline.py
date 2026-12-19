@@ -165,10 +165,12 @@ def test_seeded_sampling_matches_raw_and_sqlite(monkeypatch, tmp_path):
 
 
 def test_report_request_validates_sample_size():
-    # Bound is loader.MAX_REVIEWS, read from MAX_REVIEW_SAMPLE at import, and
-    # 500 is loader.MAX_REVIEW_HARD_CEILING -- the highest value .env may hold.
-    assert ReportRequest(restaurant_name="Test", sample_size=500).sample_size == 500
-    for invalid in (0, 501):
+    # Bound is loader.MAX_REVIEWS, read from MAX_REVIEW_SAMPLE at import (default
+    # 100; at most loader.MAX_REVIEW_HARD_CEILING), so test against whatever the
+    # environment set rather than one machine's .env.
+    cap = loader.MAX_REVIEWS
+    assert ReportRequest(restaurant_name="Test", sample_size=cap).sample_size == cap
+    for invalid in (0, cap + 1):
         with pytest.raises(ValidationError):
             ReportRequest(restaurant_name="Test", sample_size=invalid)
 

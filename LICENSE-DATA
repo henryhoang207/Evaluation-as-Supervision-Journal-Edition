@@ -1,0 +1,18 @@
+Data and documentation license
+
+The trial records, analysis outputs and other study data in backend/out_study/,
+and the documentation in docs/, are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Copyright (c) 2026 Hoan Huu Hoang and Toan Manh Nguyen
+
+Third-party data. The trial records contain Yelp business names and Yelp
+business and review identifiers that refer to the Yelp Open Dataset. These
+identifiers, and any use of the Yelp Open Dataset itself, remain subject to
+Yelp's own dataset terms of use and are not relicensed here. No Yelp review
+text is redistributed in this repository. The dataset is available from its
+provider at https://business.yelp.com/data/resources/open-dataset/.
+
+Source code in this repository is licensed separately under the MIT License;
+see LICENSE.

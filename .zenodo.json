@@ -1,0 +1,30 @@
+{
+  "title": "What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study (replication package)",
+  "upload_type": "dataset",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Hoang, Hoan Huu",
+      "affiliation": "Swinburne Vietnam, FPT University",
+      "orcid": "0009-0003-6165-0197"
+    },
+    {
+      "name": "Nguyen, Toan Manh",
+      "affiliation": "Swinburne Vietnam, FPT University",
+      "orcid": "0000-0002-9870-8837"
+    }
+  ],
+  "description": "<p>Replication package for the article <em>What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study</em> (Hoang and Nguyen). It contains the four-stage LLM review-analysis pipeline, the deterministic runtime supervisor, the fault-injection and replay harness, the pre-registrations (frozen at the Git tags <code>prereg-freeze</code> and <code>prereg-fl-freeze</code>) with amendments A1&ndash;A15, every trial record, and the offline analysis scripts that regenerate every number in the article without model calls.</p><p>Trial records hold the pipeline's outputs with Yelp business names and business/review identifiers, but no review text. The Yelp Open Dataset is not redistributed and remains under Yelp's own terms.</p><p>Licenses: data and documentation CC BY 4.0 (LICENSE-DATA); source code MIT (LICENSE).</p>",
+  "keywords": [
+    "runtime verification",
+    "LLM agents",
+    "multi-agent pipeline",
+    "fault injection",
+    "pre-registration",
+    "automated repair",
+    "self-correction",
+    "replication package"
+  ]
+}

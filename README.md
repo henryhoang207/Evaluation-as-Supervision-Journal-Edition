@@ -1,8 +1,8 @@
-# Binary Repair and Exact Restoration under Measured Feedback in a Supervised LLM Pipeline
+# What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study
 
 **Replication package and source code** for:
 
-> **Binary Repair and Exact Restoration under Measured Feedback in a Supervised LLM Pipeline**  
+> **What Deterministic Runtime Verification Buys in an LLM Agent Pipeline: A Pre-registered Fault-Injection Study**  
 > Hoan Huu Hoang, Toan Manh Nguyen  
 > Swinburne Vietnam, FPT University, Hanoi, Vietnam
 
@@ -10,7 +10,7 @@ This repository holds the supervised four-stage restaurant-review pipeline, the 
 
 ### Relation to the conference paper
 
-This journal study extends *Evaluation as Supervision: Deterministic Runtime Verification of Claims in a Multi-Agent LLM Pipeline* (EAI FISAT 2026, in press; source in [`docs/paper/main.tex`](docs/paper/main.tex)), which introduced the pipeline, the deterministic runtime supervisor, and the initial defect-incidence and instability measurements. The pipeline and deterministic supervisor (`backend/app/core/supervision.py`) are unchanged in production behaviour for this study; all fault injections, controlled repair trials, real-defect replays, downstream-propagation analyses, check calibrations, local-model runs (`Qwen2.5-7B-Instruct`), thinking-budget sweeps, and the pre-registered `gemini-3.5-flash-lite` replication are new.
+This journal study extends *Evaluation as Supervision: Deterministic Runtime Verification of Claims in a Multi-Agent LLM Pipeline* (EAI FISAT 2026, in press), which introduced the pipeline, the deterministic runtime supervisor, and the initial defect-incidence and instability measurements. The pipeline and deterministic supervisor (`backend/app/core/supervision.py`) are unchanged in production behaviour for this study; all fault injections, controlled repair trials, real-defect replays, downstream-propagation analyses, check calibrations, local-model runs (`Qwen2.5-7B-Instruct`), thinking-budget sweeps, and the pre-registered `gemini-3.5-flash-lite` replication are new.
 
 ---
 
@@ -148,9 +148,7 @@ After every stage, the deterministic runtime supervisor (`backend/app/core/super
 |-- docs/
 |   |-- paper/
 |   |   |-- PREREGISTRATION.md   # Frozen pre-registration + Amendments A1-A15
-|   |   |-- RESULTS.md           # Consolidated study results ledger
-|   |   |-- main.tex             # Conference version (EAI FISAT 2026)
-|   |   `-- journal/             # Journal draft sources
+|   |   `-- RESULTS.md           # Consolidated study results ledger
 |   `-- EVALUATION_REPORT.md
 `-- frontend/                    # React dashboard and SSE pipeline monitor
 ```
@@ -165,7 +163,7 @@ After every stage, the deterministic runtime supervisor (`backend/app/core/super
   cd backend
   python scripts/build_db.py
   ```
-- **Model availability:** Offline re-analysis from committed records runs indefinitely without API access. Live re-execution on `gemini-2.5-flash` will no longer be available after its scheduled withdrawal on 1 December 2026; live re-execution remains available on `gemini-3.5-flash-lite` (Amendment A15) and locally via Ollama (`Qwen2.5-7B-Instruct`, see `backend/.env.local.example`).
+- **Model availability:** Offline re-analysis from committed records runs indefinitely without API access. Live re-execution on `gemini-2.5-flash` is no longer possible following its withdrawal on 1 December 2026; live re-execution remains available on `gemini-3.5-flash-lite` (Amendment A15) and locally via Ollama (`Qwen2.5-7B-Instruct`, see `backend/.env.local.example`).
 
 ---
 
@@ -184,3 +182,11 @@ Copy `backend/.env.example` (hosted Gemini OpenAI-compatible endpoint) or `backe
   npm run dev
   ```
   Set `VITE_API_BASE_URL` if the backend is not served at `http://localhost:8000`.
+
+---
+
+## License
+
+- **Code** (pipeline, supervisor, harness, analysis scripts, tests, frontend): MIT, see [`LICENSE`](LICENSE).
+- **Data and documentation** (trial records and analysis outputs in `backend/out_study/`, `docs/`): CC BY 4.0, see [`LICENSE-DATA`](LICENSE-DATA).
+- Yelp business names and business/review identifiers in the trial records refer to the Yelp Open Dataset and remain subject to Yelp's dataset terms; no Yelp review text is redistributed.
