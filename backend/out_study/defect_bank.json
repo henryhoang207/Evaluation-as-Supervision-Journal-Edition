@@ -888,41 +888,48 @@
     "cells": [
       {
         "business": "Ameristar Casino Resort Spa St. Charles",
+        "business_id": "o3hDZ2nv80tApZMNQw2aZA",
         "stage": "reasoning_agent"
       },
       {
         "business": "Ameristar Casino Resort Spa St. Charles",
+        "business_id": "o3hDZ2nv80tApZMNQw2aZA",
         "stage": "strategy_agent"
       },
       {
         "business": "Izzo's Illegal Burrito",
+        "business_id": "ZGznjpkqi6a_It4lAgCnYw",
         "stage": "strategy_agent"
       },
       {
         "business": "Johnny's Jamaican Grill",
+        "business_id": "4h88UgiaoNt3P0r97VJrow",
         "stage": "strategy_agent"
       },
       {
         "business": "Nomzilla! Sushi Et Cetera",
+        "business_id": "FnEWE7CdxTolKWEgVKAlsg",
         "stage": "reasoning_agent"
       },
       {
         "business": "Red Lobster",
+        "business_id": "_cXaVePsZOiKlXwsQ8vcxA",
         "stage": "strategy_agent"
       },
       {
         "business": "The Libertine Liquor Bar",
+        "business_id": "v5kwdvmg-J8g-ll0nkc3Sw",
         "stage": "strategy_agent"
       }
     ],
     "observations_per_cell": {
-      "Red Lobster / strategy_agent": 1,
-      "Izzo's Illegal Burrito / strategy_agent": 4,
-      "Nomzilla! Sushi Et Cetera / reasoning_agent": 3,
-      "Ameristar Casino Resort Spa St. Charles / strategy_agent": 1,
-      "Johnny's Jamaican Grill / strategy_agent": 1,
-      "The Libertine Liquor Bar / strategy_agent": 1,
-      "Ameristar Casino Resort Spa St. Charles / reasoning_agent": 2
+      "Red Lobster [_cXaVePsZOiKlXwsQ8vcxA] / strategy_agent": 1,
+      "Izzo's Illegal Burrito [ZGznjpkqi6a_It4lAgCnYw] / strategy_agent": 4,
+      "Nomzilla! Sushi Et Cetera [FnEWE7CdxTolKWEgVKAlsg] / reasoning_agent": 3,
+      "Ameristar Casino Resort Spa St. Charles [o3hDZ2nv80tApZMNQw2aZA] / strategy_agent": 1,
+      "Johnny's Jamaican Grill [4h88UgiaoNt3P0r97VJrow] / strategy_agent": 1,
+      "The Libertine Liquor Bar [v5kwdvmg-J8g-ll0nkc3Sw] / strategy_agent": 1,
+      "Ameristar Casino Resort Spa St. Charles [o3hDZ2nv80tApZMNQw2aZA] / reasoning_agent": 2
     }
   }
 }
